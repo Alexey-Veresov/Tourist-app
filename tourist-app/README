@@ -1,0 +1,7 @@
+cmd
+cd C:\Users\HOME\Desktop\tourist-app
+mvn exec:java -Dexec.mainClass=com.tourist.Main СЕРВЕР
+
+cd C:\Users\HOME\Desktop\tourist-app
+mvn compile
+java -cp target/classes com.tourist.ConsoleClient КЛИЕНТ

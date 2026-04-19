@@ -1,0 +1,15 @@
+com\tourist\database\ImageRepository.class
+com\tourist\database\models\Landmark.class
+com\tourist\database\LandmarkRepository.class
+com\tourist\Main.class
+com\tourist\services\LandmarkService.class
+com\tourist\database\CategoryRepository.class
+com\tourist\database\models\Address.class
+com\tourist\database\models\Category.class
+com\tourist\config\Config.class
+com\tourist\services\AddressService.class
+com\tourist\services\CategoryService.class
+com\tourist\database\DatabaseConnection.class
+com\tourist\ConsoleClient.class
+com\tourist\database\AddressRepository.class
+com\tourist\database\models\Image.class
